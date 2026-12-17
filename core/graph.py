@@ -34,8 +34,8 @@ from core.tools import TOOLS_BASE, buscar_documentos, analizar_ventas
 from core.rag import obtener_motor
 from core.structured import ReporteEjecutivo
 
-NOMBRE_AGENTE = os.getenv("AGENT_NAME", "Asistente")
-ROL_AGENTE = os.getenv("AGENT_ROLE", "asistente de TechnoDistrib S.A.S.")
+NOMBRE_AGENTE = os.getenv("AGENT_NAME", "Cometa")
+ROL_AGENTE = os.getenv("AGENT_ROLE", "asistente normatividad Servicio Nacional de Aprendizaje SENA")
 
 
 def limpiar_pensamiento(texto: str) -> str:
@@ -78,8 +78,8 @@ def nodo_coordinador(estado: EstadoAgente) -> dict:
 Responde SOLO con la categoría, en minúsculas, sin explicación ni puntuación.
 
 Ejemplos:
-"¿Qué garantía tiene el portátil Dell?" -> documentos
-"¿Cuál es la política de devoluciones?" -> documentos
+"¿Cúal es el proceso de deserción?" -> documentos
+"¿Cúales son los deberes de aprendiz?" -> documentos
 "Genera un reporte ejecutivo de ventas" -> reporte
 "Necesito un informe ejecutivo de la situación de RRHH" -> reporte
 "Dame un resumen estructurado del negocio" -> reporte

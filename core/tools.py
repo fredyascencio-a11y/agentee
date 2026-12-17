@@ -158,4 +158,4 @@ def analizar_ventas(agrupar_por: str = "region") -> str:
 
 
 # ✏️ MODIFICA AQUÍ: agrega o quita herramientas del agente conversacional
-TOOLS_BASE = [calculadora, fecha_hora_actual, consultar_clima, buscar_documentos, analizar_ventas]
+TOOLS_BASE = [calculadora, fecha_hora_actual, consultar_clima, buscar_documentos]

@@ -12,7 +12,7 @@ def crear_llm(temperature=None, max_tokens=None, modelo=None):
       - with_structured_output       -> más confiable con GROQ_MODEL_ESTRUCTURADO
     """
     proveedor   = os.getenv("LLM_PROVIDER", "groq")
-    temperature = temperature if temperature is not None else float(os.getenv("TEMPERATURE", "0.7"))
+    temperature = temperature if temperature is not None else float(os.getenv("TEMPERATURE", "0.6"))
     max_tokens  = max_tokens  if max_tokens  is not None else int(os.getenv("MAX_TOKENS", "1024"))
     if proveedor == "groq":
         from langchain_groq import ChatGroq

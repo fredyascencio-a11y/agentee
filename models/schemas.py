@@ -104,7 +104,7 @@ class HealthResponse(BaseModel):
         json_schema_extra = {
             "example": {
                 "status":    "ok",
-                "agente":    "MiAgente",
+                "agente":    "Cometa",
                 "proveedor": "groq",
                 "version":   "1.0.0"
             }
